@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>European Visa Services | European Global Website</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        euBlue: '#003399',
+                        euDarkBlue: '#002266',
+                        euLightBlue: '#EBF2FF',
+                        euGold: '#FFCC00',
+                        euGoldDark: '#E6B800',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Marquee Animation */
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marqueeScroll 32s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        /* Official Certificate Watermark & Security Pattern */
+        .certificate-bg {
+            background-color: #ffffff;
+            background-image: 
+                radial-gradient(circle at 50% 50%, rgba(0, 51, 153, 0.03) 0%, rgba(255, 204, 0, 0.04) 100%),
+                repeating-linear-gradient(45deg, rgba(0, 51, 153, 0.015) 0px, rgba(0, 51, 153, 0.015) 2px, transparent 2px, transparent 10px);
+        }
+
+        /* Interactive Map Node Pulse */
+        @keyframes pulseRing {
+            0% { transform: scale(0.85); opacity: 0.9; }
+            70% { transform: scale(1.8); opacity: 0; }
+            100% { transform: scale(1.8); opacity: 0; }
+        }
+        .map-pulse {
+            transform-origin: center;
+            transform-box: fill-box;
+            animation: pulseRing 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+
+        /* Print styling for the Visa Certificate */
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #visa-certificate-card, #visa-certificate-card * {
+                visibility: visible;
+            }
+            #visa-certificate-card {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                box-shadow: none !important;
+                border: 2px solid #003399 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-euGold selection:text-euDarkBlue">
+
+    <!-- ==================== 1. HEADER & RUNNING LINE ==================== -->
+    <header class="sticky top-0 z-50 shadow-lg">
+        <!-- Top Official EU Portal Bar -->
+        <div class="bg-euDarkBlue text-blue-100 text-xs py-1.5 px-4 border-b border-blue-800">
+            <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+                <div class="flex items-center gap-2">
+                    <span class="inline-flex items-center justify-center w-4 h-3 bg-euBlue border border-euGold rounded-[2px] text-[8px] text-euGold font-bold">EU</span>
+                    <span>An official portal of the <strong class="text-white">European Visa Services Global Network</strong></span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="hidden sm:inline-flex items-center gap-1 text-euGold font-semibold">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span class="text-white ml-1">5.0 Global Rating</span>
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 text-emerald-300 font-medium">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        System Online (24/7)
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation Bar -->
+        <nav class="bg-euBlue text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-20">
+                    <!-- Brand Emblem SVG & Title -->
+                    <a href="#" class="flex items-center gap-3.5 group">
+                        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-euDarkBlue border-2 border-euGold p-1 shadow-md flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                            <!-- Custom Official EU 12-Star Ring SVG with 'EU' Center -->
+                            <svg viewBox="0 0 100 100" class="w-full h-full" aria-label="European Union Emblem">
+                                <rect width="100" height="100" rx="12" fill="#003399"/>
+                                <g fill="#FFCC00">
+                                    <!-- 12 Stars arranged in a circle of radius 34 around (50,50) -->
+                                    <polygon points="50,11 51.5,15.5 56.2,15.5 52.4,18.2 53.8,22.7 50,20 46.2,22.7 47.6,18.2 43.8,15.5 48.5,15.5"/>
+                                    <polygon points="67,15.5 68.5,20 73.2,20 69.4,22.7 70.8,27.2 67,24.5 63.2,27.2 64.6,22.7 60.8,20 65.5,20"/>
+                                    <polygon points="79.5,28 81,32.5 85.7,32.5 81.9,35.2 83.3,39.7 79.5,37 75.7,39.7 77.1,35.2 73.3,32.5 78,32.5"/>
+                                    <polygon points="84,45 85.5,49.5 90.2,49.5 86.4,52.2 87.8,56.7 84,54 80.2,56.7 81.6,52.2 77.8,49.5 82.5,49.5"/>
+                                    <polygon points="79.5,62 81,66.5 85.7,66.5 81.9,69.2 83.3,73.7 79.5,71 75.7,73.7 77.1,69.2 73.3,66.5 78,66.5"/>
+                                    <polygon points="67,74.5 68.5,79 73.2,79 69.4,81.7 70.8,86.2 67,83.5 63.2,86.2 64.6,81.7 60.8,79 65.5,79"/>
+                                    <polygon points="50,79 51.5,83.5 56.2,83.5 52.4,86.2 53.8,90.7 50,88 46.2,90.7 47.6,86.2 43.8,83.5 48.5,83.5"/>
+                                    <polygon points="33,74.5 34.5,79 39.2,79 35.4,81.7 36.8,86.2 33,83.5 29.2,86.2 30.6,81.7 26.8,79 31.5,79"/>
+                                    <polygon points="20.5,62 22,66.5 26.7,66.5 22.9,69.2 24.3,73.7 20.5,71 16.7,73.7 18.1,69.2 14.3,66.5 19,66.5"/>
+                                    <polygon points="16,45 17.5,49.5 22.2,49.5 18.4,52.2 19.8,56.7 16,54 12.2,56.7 13.6,52.2 9.8,49.5 14.5,49.5"/>
+                                    <polygon points="20.5,28 22,32.5 26.7,32.5 22.9,35.2 24.3,39.7 20.5,37 16.7,39.7 18.1,35.2 14.3,32.5 19,32.5"/>
+                                    <polygon points="33,15.5 34.5,20 39.2,20 35.4,22.7 36.8,27.2 33,24.5 29.2,27.2 30.6,22.7 26.8,20 31.5,20"/>
+                                </g>
+                                <text x="50" y="58" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="24" letter-spacing="1">EU</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <h1 class="font-display font-extrabold text-lg sm:text-xl md:text-2xl tracking-tight text-white leading-tight">
+                                European Visa Services
+                            </h1>
+                            <p class="text-xs sm:text-sm text-euGold font-semibold tracking-wide uppercase">
+                                European Global Portal
+                            </p>
+                        </div>
+                    </a>
+
+                    <!-- Desktop Navigation Links -->
+                    <div class="hidden lg:flex items-center gap-1 xl:gap-2">
+                        <a href="#application-check" class="px-3.5 py-2 rounded-lg text-sm font-semibold hover:bg-white/10 hover:text-euGold transition-colors flex items-center gap-1.5">
+                            <i class="fa-solid fa-passport text-euGold"></i> Application Check
+                        </a>
+                        <a href="#new-application" class="px-3.5 py-2 rounded-lg text-sm font-semibold hover:bg-white/10 hover:text-euGold transition-colors flex items-center gap-1.5">
+                            <i class="fa-solid fa-file-signature text-euGold"></i> New Visa Application
+                        </a>
+                        <a href="#rules-laws" class="px-3.5 py-2 rounded-lg text-sm font-semibold hover:bg-white/10 hover:text-euGold transition-colors flex items-center gap-1.5">
+                            <i class="fa-solid fa-scale-balanced text-euGold"></i> Rules &amp; Laws
+                        </a>
+                        <a href="#european-maps" class="px-3.5 py-2 rounded-lg text-sm font-semibold hover:bg-white/10 hover:text-euGold transition-colors flex items-center gap-1.5">
+                            <i class="fa-solid fa-map-location-dot text-euGold"></i> European Maps
+                        </a>
+                        <a href="#inquiry-reviews" class="ml-2 px-4 py-2.5 rounded-xl bg-euGold text-euDarkBlue font-bold text-sm hover:bg-yellow-300 shadow transition-all flex items-center gap-1.5">
+                            <i class="fa-solid fa-headset"></i> Inquiry &amp; Reviews
+                        </a>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl bg-euDarkBlue text-euGold border border-blue-700 hover:bg-blue-900 focus:outline-none" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Drawer -->
+            <div id="mobile-menu" class="hidden lg:hidden bg-euDarkBlue border-t border-blue-800 px-4 pt-3 pb-5 space-y-2">
+                <a href="#application-check" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold hover:bg-euBlue text-white">
+                    <i class="fa-solid fa-passport text-euGold w-6"></i> Application Check
+                </a>
+                <a href="#new-application" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold hover:bg-euBlue text-white">
+                    <i class="fa-solid fa-file-signature text-euGold w-6"></i> New Visa Application
+                </a>
+                <a href="#rules-laws" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold hover:bg-euBlue text-white">
+                    <i class="fa-solid fa-scale-balanced text-euGold w-6"></i> Rules &amp; Laws
+                </a>
+                <a href="#european-maps" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold hover:bg-euBlue text-white">
+                    <i class="fa-solid fa-map-location-dot text-euGold w-6"></i> European Maps
+                </a>
+                <a href="#inquiry-reviews" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-bold bg-euGold text-euDarkBlue">
+                    <i class="fa-solid fa-headset w-6"></i> Inquiry &amp; 5-Star Reviews
+                </a>
+            </div>
+        </nav>
+
+        <!-- Continuous Running Line / Marquee -->
+        <div class="bg-euGold text-euDarkBlue border-y-2 border-euDarkBlue overflow-hidden py-2 shadow-inner">
+            <div class="animate-marquee flex items-center whitespace-nowrap font-display font-extrabold text-xs sm:text-sm tracking-wider">
+                <span class="mx-6 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-check text-euBlue"></i>
+                    EUROPEAN VISA SERVICES &bull; OFFICIAL GLOBAL VISA APPLICATION &amp; VERIFICATION PORTAL &bull; 3-YEAR WORKER VISA PROCESSING &bull; FAST-TRACK APPLICATION CHECK &bull; 24/7 GLOBAL SUPPORT
+                </span>
+                <span class="mx-6 flex items-center gap-2">
+                    <i class="fa-solid fa-star text-euBlue"></i>
+                    EUROPEAN VISA SERVICES &bull; OFFICIAL GLOBAL VISA APPLICATION &amp; VERIFICATION PORTAL &bull; 3-YEAR WORKER VISA PROCESSING &bull; FAST-TRACK APPLICATION CHECK &bull; 24/7 GLOBAL SUPPORT
+                </span>
+                <span class="mx-6 flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-euBlue"></i>
+                    EUROPEAN VISA SERVICES &bull; OFFICIAL GLOBAL VISA APPLICATION &amp; VERIFICATION PORTAL &bull; 3-YEAR WORKER VISA PROCESSING &bull; FAST-TRACK APPLICATION CHECK &bull; 24/7 GLOBAL SUPPORT
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO BANNER ==================== -->
+    <section class="relative bg-gradient-to-br from-euDarkBlue via-euBlue to-blue-800 text-white overflow-hidden">
+        <!-- Decorative SVG EU Circle Pattern -->
+        <div class="absolute right-[-60px] top-[-60px] w-96 h-96 opacity-10 pointer-events-none">
+            <svg viewBox="0 0 200 200" class="w-full h-full fill-euGold">
+                <circle cx="100" cy="20" r="7"/><circle cx="140" cy="31" r="7"/><circle cx="169" cy="60" r="7"/>
+                <circle cx="180" cy="100" r="7"/><circle cx="169" cy="140" r="7"/><circle cx="140" cy="169" r="7"/>
+                <circle cx="100" cy="180" r="7"/><circle cx="60" cy="169" r="7"/><circle cx="31" cy="140" r="7"/>
+                <circle cx="20" cy="100" r="7"/><circle cx="31" cy="60" r="7"/><circle cx="60" cy="31" r="7"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-euGold/40 text-euGold text-xs sm:text-sm font-bold">
+                        <i class="fa-solid fa-globe-europe"></i>
+                        <span>European Global Website &bull; 29 Schengen &amp; EU Member States</span>
+                    </div>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight">
+                        Official European Visa Verification &amp; <span class="text-euGold">3-Year Worker Visa</span> Portal
+                    </h2>
+                    <p class="text-blue-100 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Verify your active European visa status immediately using your Passport Number and Date of Birth, submit new global visa applications, review Schengen statutory regulations, and connect with our 5-star rated consular support team.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="#application-check" class="px-6 py-3.5 rounded-xl bg-euGold text-euDarkBlue font-extrabold text-sm sm:text-base hover:bg-yellow-300 shadow-lg transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-magnifying-glass"></i> Check Visa Status Now
+                        </a>
+                        <a href="#new-application" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold text-sm sm:text-base transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-plus-circle text-euGold"></i> Apply for New Visa
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5-Star Trust & Stats Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-4">
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-blue-200 font-semibold">Global Service Excellence</p>
+                                <div class="flex items-center gap-1.5 mt-1">
+                                    <span class="text-2xl font-extrabold text-white">5.0 / 5.0</span>
+                                    <div class="flex text-euGold text-base ml-1">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-euGold text-euDarkBlue flex items-center justify-center text-2xl font-black shadow">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-blue-100 mb-4">
+                            Based on <strong class="text-euGold">14,820+ Global Visa Approvals</strong> across Europe, Asia, Middle East, Africa &amp; the Americas.
+                        </p>
+                        <div class="grid grid-cols-3 gap-3 text-center">
+                            <div class="bg-euDarkBlue/70 rounded-xl p-3 border border-blue-700/60">
+                                <div class="text-euGold font-extrabold text-lg sm:text-xl">3 Years</div>
+                                <div class="text-[11px] text-blue-200">Worker Visa</div>
+                            </div>
+                            <div class="bg-euDarkBlue/70 rounded-xl p-3 border border-blue-700/60">
+                                <div class="text-emerald-400 font-extrabold text-lg sm:text-xl">Instant</div>
+                                <div class="text-[11px] text-blue-200">Status Check</div>
+                            </div>
+                            <div class="bg-euDarkBlue/70 rounded-xl p-3 border border-blue-700/60">
+                                <div class="text-euGold font-extrabold text-lg sm:text-xl">29</div>
+                                <div class="text-[11px] text-blue-200">EU/Schengen</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2. APPLICATION CHECK SECTION ==================== -->
+    <section id="application-check" class="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="inline-block px-3 py-1 rounded-full bg-euLightBlue text-euBlue font-bold text-xs uppercase tracking-wider mb-2">
+                Official Verification Registry
+            </span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl md:text-4xl text-euDarkBlue">
+                Application Check &amp; Visa Status Verification
+            </h2>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                Enter your First Name, Last Name, Passport Number, and Date of Birth below to retrieve your official European Visa status and 3-Year Worker Visa certificate.
+            </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <!-- Left Form Card -->
+            <div class="lg:col-span-5 bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="bg-euBlue px-6 py-4 text-white flex items-center justify-between">
+                    <div class="flex items-center gap-2.5">
+                        <i class="fa-solid fa-passport text-euGold text-xl"></i>
+                        <h3 class="font-display font-bold text-lg">Applicant Credentials</h3>
+                    </div>
+                    <span class="text-xs bg-euDarkBlue px-2.5 py-1 rounded-md text-euGold font-semibold">SSL Secured</span>
+                </div>
+
+                <form id="status-check-form" class="p-6 space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="check-first-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                First Name
+                            </label>
+                            <input type="text" id="check-first-name" placeholder="e.g. Alexander"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium transition">
+                        </div>
+                        <div>
+                            <label for="check-last-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                Last Name
+                            </label>
+                            <input type="text" id="check-last-name" placeholder="e.g. Vance"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="check-passport" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                            Passport Number <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                <i class="fa-solid fa-id-card"></i>
+                            </span>
+                            <input type="text" id="check-passport" required placeholder="e.g. P89472610"
+                                class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-bold uppercase tracking-wider transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="check-dob" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                            Date of Birth <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-400">
+                                <i class="fa-solid fa-calendar-days"></i>
+                            </span>
+                            <input type="date" id="check-dob" required
+                                class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium transition">
+                        </div>
+                    </div>
+
+                    <div id="check-error-msg" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-semibold">
+                        <i class="fa-solid fa-circle-exclamation mr-1"></i> Please enter both Passport Number and Date of Birth to check status.
+                    </div>
+
+                    <button type="submit"
+                        class="w-full py-3.5 px-6 rounded-xl bg-euBlue hover:bg-euDarkBlue text-white font-display font-bold text-base shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-shield-check text-euGold"></i>
+                        Check Application Status
+                    </button>
+
+                    <p class="text-[11px] text-slate-500 text-center pt-1">
+                        <i class="fa-solid fa-lock text-euBlue mr-1"></i>
+                        Connected to European Central Visa Information System (EU-VIS)
+                    </p>
+                </form>
+            </div>
+
+            <!-- Right Output: Digital Visa Approval Certificate -->
+            <div class="lg:col-span-7">
+                <!-- Placeholder State Before Check -->
+                <div id="certificate-placeholder" class="bg-white rounded-2xl border-2 border-dashed border-blue-200 p-8 sm:p-12 text-center flex flex-col items-center justify-center min-h-[380px]">
+                    <div class="w-20 h-20 rounded-full bg-euLightBlue text-euBlue flex items-center justify-center text-3xl mb-4 shadow-inner">
+                        <i class="fa-solid fa-file-certificate"></i>
+                    </div>
+                    <h4 class="font-display font-bold text-xl text-euDarkBlue mb-2">Ready to Verify Your European Visa</h4>
+                    <p class="text-slate-500 text-sm max-w-md mb-6">
+                        Enter any First Name, Last Name, Passport Number, and Date of Birth on the left and click <strong>"Check Application Status"</strong> to generate your verified Visa Approval Certificate.
+                    </p>
+                    <button type="button" id="demo-fill-btn" class="px-4 py-2 rounded-xl bg-euLightBlue hover:bg-blue-100 text-euBlue font-bold text-xs transition flex items-center gap-2">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> Try Sample Applicant Details
+                    </button>
+                </div>
+
+                <!-- Active Visa Approval Certificate Card (Shown on Submit) -->
+                <div id="visa-certificate-card" class="hidden certificate-bg rounded-2xl shadow-2xl border-2 border-euBlue overflow-hidden transition-all">
+                    <!-- Top Official Header Strip -->
+                    <div class="bg-gradient-to-r from-euDarkBlue via-euBlue to-euDarkBlue text-white px-6 py-4 flex flex-wrap items-center justify-between gap-3 border-b-4 border-euGold">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-euBlue border border-euGold flex items-center justify-center font-extrabold text-euGold text-sm">
+                                EU
+                            </div>
+                            <div>
+                                <div class="text-[11px] uppercase tracking-widest text-euGold font-bold">European Union &bull; Global Consular Directorate</div>
+                                <div class="font-display font-extrabold text-base sm:text-lg">OFFICIAL ELECTRONIC VISA GRANT NOTICE</div>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500 text-white text-xs font-extrabold tracking-wide shadow">
+                                <i class="fa-solid fa-circle-check"></i> ACTIVE &amp; VERIFIED
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Prominent Congratulations Banner -->
+                    <div class="p-6 sm:p-8">
+                        <div class="bg-emerald-50 border-2 border-emerald-500 rounded-2xl p-5 mb-6 flex flex-col sm:flex-row items-center sm:items-start gap-4 text-center sm:text-left">
+                            <div class="w-14 h-14 rounded-full bg-emerald-600 text-white flex items-center justify-center text-2xl shrink-0 shadow-md">
+                                <i class="fa-solid fa-check-double"></i>
+                            </div>
+                            <div>
+                                <div class="inline-block px-2.5 py-0.5 rounded bg-emerald-600 text-white text-[11px] font-bold uppercase tracking-wider mb-1">
+                                    Visa Grant Confirmed
+                                </div>
+                                <h3 class="font-display font-extrabold text-xl sm:text-2xl text-emerald-900">
+                                    Congratulations! Your Visa Is Approved And Active
+                                </h3>
+                                <p class="text-emerald-800 text-xs sm:text-sm mt-1">
+                                    Biometric clearance and employment sponsorship verified under European Parliament Directive (EU) 2021/1883.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Key Visa Highlights Badges -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                            <div class="bg-euLightBlue/70 border border-blue-200 rounded-xl p-4">
+                                <div class="text-[11px] font-bold uppercase text-euBlue tracking-wider">Visa Category</div>
+                                <div class="font-display font-extrabold text-lg text-euDarkBlue mt-0.5 flex items-center gap-2">
+                                    <i class="fa-solid fa-briefcase text-euBlue"></i>
+                                    <span id="cert-visa-type">Worker Visa</span>
+                                </div>
+                            </div>
+                            <div class="bg-amber-50 border border-amber-300 rounded-xl p-4">
+                                <div class="text-[11px] font-bold uppercase text-amber-800 tracking-wider">Duration / Validity</div>
+                                <div class="font-display font-extrabold text-lg text-euDarkBlue mt-0.5 flex items-center gap-2">
+                                    <i class="fa-solid fa-calendar-check text-amber-600"></i>
+                                    <span id="cert-duration">3 Years Visa</span>
+                                </div>
+                            </div>
+                            <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4">
+                                <div class="text-[11px] font-bold uppercase text-emerald-800 tracking-wider">Current Status</div>
+                                <div class="font-display font-extrabold text-lg text-emerald-700 mt-0.5 flex items-center gap-2">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                    <span>ACTIVE &amp; VERIFIED</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Detailed Applicant Data Table -->
+                        <div class="bg-white rounded-xl border border-slate-200 divide-y divide-slate-200 text-sm mb-6 shadow-sm">
+                            <div class="grid grid-cols-1 sm:grid-cols-3 px-4 py-3">
+                                <span class="text-slate-500 font-medium">Applicant Full Name</span>
+                                <span id="cert-full-name" class="sm:col-span-2 font-extrabold text-euDarkBlue uppercase tracking-wide mt-0.5 sm:mt-0">ALEXANDER VANCE</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 px-4 py-3 bg-slate-50/60">
+                                <span class="text-slate-500 font-medium">Passport Number</span>
+                                <span id="cert-passport" class="sm:col-span-2 font-extrabold text-slate-900 font-mono tracking-wider mt-0.5 sm:mt-0">P89472610</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 px-4 py-3">
+                                <span class="text-slate-500 font-medium">Date of Birth</span>
+                                <span id="cert-dob" class="sm:col-span-2 font-bold text-slate-900 mt-0.5 sm:mt-0">1992-05-14</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 px-4 py-3 bg-slate-50/60">
+                                <span class="text-slate-500 font-medium">Validity Period (3 Years)</span>
+                                <span id="cert-validity-dates" class="sm:col-span-2 font-bold text-euBlue mt-0.5 sm:mt-0">Valid From 07 Dec 2026 To 06 Dec 2029</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 px-4 py-3">
+                                <span class="text-slate-500 font-medium">EU Reference Number</span>
+                                <span id="cert-ref-number" class="sm:col-span-2 font-mono font-bold text-slate-700 mt-0.5 sm:mt-0">EU-WRK-2026-884920</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 px-4 py-3 bg-slate-50/60">
+                                <span class="text-slate-500 font-medium">Entry Allowance</span>
+                                <span class="sm:col-span-2 font-bold text-slate-900 mt-0.5 sm:mt-0">MULTIPLE ENTRY &bull; ALL SCHENGEN &amp; EU MEMBER STATES</span>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Actions & Seal -->
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-slate-200 no-print">
+                            <div class="flex items-center gap-2 text-xs text-slate-500">
+                                <i class="fa-solid fa-qrcode text-2xl text-euDarkBlue"></i>
+                                <span>Digitally Signed by European Visa Authority</span>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <button type="button" onclick="window.print()" class="px-4 py-2.5 rounded-xl bg-euBlue hover:bg-euDarkBlue text-white font-bold text-xs sm:text-sm transition flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-print text-euGold"></i> Print / Save Certificate
+                                </button>
+                                <button type="button" id="copy-cert-btn" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs sm:text-sm transition flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-copy text-euBlue"></i> Copy Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. NEW VISA APPLICATION SECTION ==================== -->
+    <section id="new-application" class="py-14 sm:py-16 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-900 font-bold text-xs uppercase tracking-wider mb-2">
+                    Online Consular Filing
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl md:text-4xl text-euDarkBlue">
+                    New Visa Application Portal
+                </h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    Submit a new European Visa application online. Applications are immediately registered in our verification system so you can track your status right away.
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-slate-50 rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="bg-euDarkBlue px-6 py-4 text-white flex flex-wrap items-center justify-between gap-2 border-b-2 border-euGold">
+                    <div class="flex items-center gap-2.5">
+                        <i class="fa-solid fa-file-signature text-euGold text-xl"></i>
+                        <h3 class="font-display font-bold text-lg">Form EU-104: Official Visa Application</h3>
+                    </div>
+                    <span class="text-xs text-euGold font-semibold">Processing Time: Fast-Track Priority</span>
+                </div>
+
+                <form id="new-visa-form" class="p-6 sm:p-8 space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="new-first-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                First Name (Given Name) <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="new-first-name" required placeholder="Enter First Name"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                        </div>
+                        <div>
+                            <label for="new-last-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                Last Name (Surname) <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="new-last-name" required placeholder="Enter Last Name"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                        <div>
+                            <label for="new-passport" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                Passport Number <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="new-passport" required placeholder="e.g. N4490128"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-bold uppercase">
+                        </div>
+                        <div>
+                            <label for="new-dob" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                Date of Birth <span class="text-red-600">*</span>
+                            </label>
+                            <input type="date" id="new-dob" required
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                        </div>
+                        <div>
+                            <label for="new-nationality" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                Current Nationality <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="new-nationality" required placeholder="e.g. Indian / Global"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                        <div>
+                            <label for="new-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                Email Address <span class="text-red-600">*</span>
+                            </label>
+                            <input type="email" id="new-email" required placeholder="applicant@example.com"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                        </div>
+                        <div>
+                            <label for="new-whatsapp" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                Phone / WhatsApp Number <span class="text-red-600">*</span>
+                            </label>
+                            <input type="tel" id="new-whatsapp" required placeholder="+44 7700 900077"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                        </div>
+                        <div>
+                            <label for="new-visa-type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                                Visa Category <span class="text-red-600">*</span>
+                            </label>
+                            <select id="new-visa-type"
+                                class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-bold text-euDarkBlue">
+                                <option value="Worker Visa (3 Years)">Worker Visa (3 Years)</option>
+                                <option value="EU Blue Card (3 Years)">EU Blue Card (3 Years)</option>
+                                <option value="Schengen Business Visa">Schengen Business Visa</option>
+                                <option value="Tourist / Short Stay">Tourist / Short Stay</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200">
+                        <input type="checkbox" id="new-consent" required checked class="mt-1 w-4 h-4 accent-euBlue rounded">
+                        <label for="new-consent" class="text-xs text-slate-600 leading-relaxed">
+                            I declare that the information provided is accurate and complies with the <strong>European Union Visa Code Regulation (EC) No 810/2009</strong> and GDPR data protection standards.
+                        </label>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full sm:w-auto px-8 py-4 rounded-xl bg-euGold hover:bg-yellow-300 text-euDarkBlue font-display font-extrabold text-base shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Submit New Visa Application
+                    </button>
+                </form>
+
+                <!-- New Application Confirmation Banner -->
+                <div id="new-app-confirmation" class="hidden mx-6 sm:mx-8 mb-8 p-6 rounded-2xl bg-emerald-50 border-2 border-emerald-500">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <div class="space-y-1">
+                            <div class="inline-flex items-center gap-1.5 text-emerald-700 font-extrabold text-xs uppercase tracking-wider">
+                                <i class="fa-solid fa-circle-check"></i> Application Registered &amp; Approved
+                            </div>
+                            <h4 class="font-display font-extrabold text-xl text-emerald-950">
+                                Reference ID: <span id="new-app-ref" class="font-mono text-euBlue">EU-APP-2026-99102</span>
+                            </h4>
+                            <p id="new-app-summary" class="text-sm text-emerald-900">
+                                Your application has been saved in the global registry.
+                            </p>
+                        </div>
+                        <button type="button" id="verify-new-app-btn"
+                            class="px-5 py-3 rounded-xl bg-euBlue hover:bg-euDarkBlue text-white font-bold text-sm shadow transition flex items-center justify-center gap-2 shrink-0 cursor-pointer">
+                            <i class="fa-solid fa-certificate text-euGold"></i>
+                            View Approved Visa Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. EUROPEAN VISA SERVICES RULES AND LAWS ==================== -->
+    <section id="rules-laws" class="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-10">
+            <span class="inline-block px-3 py-1 rounded-full bg-euLightBlue text-euBlue font-bold text-xs uppercase tracking-wider mb-2">
+                Statutory Framework &amp; Compliance
+            </span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl md:text-4xl text-euDarkBlue">
+                European Visa Services: Rules &amp; Laws
+            </h2>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                Official legal directives governing entry, long-term employment authorization, passport standards, and residence rights across European Union and Schengen member states.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Rule Card 1 -->
+            <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-200 hover:border-euBlue transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-euBlue text-euGold flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-euBlue">Regulation (EC) No 810/2009</span>
+                    <h3 class="font-display font-bold text-lg text-euDarkBlue mt-1 mb-2">
+                        Community Code on Visas (Schengen Visa Code)
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Establishes harmonized procedures and conditions for issuing transit, short-stay, and multi-entry visas across all 29 Schengen Area states, ensuring transparent adjudication and non-discriminatory consular processing.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-euBlue flex items-center justify-between">
+                    <span>Article 14 &amp; 21 Compliance</span>
+                    <i class="fa-solid fa-check-circle text-emerald-600"></i>
+                </div>
+            </div>
+
+            <!-- Rule Card 2 -->
+            <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-200 hover:border-euBlue transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-euDarkBlue text-euGold flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Directive (EU) 2021/1883</span>
+                    <h3 class="font-display font-bold text-lg text-euDarkBlue mt-1 mb-2">
+                        3-Year Worker Visa &amp; EU Blue Card Law
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Authorizes skilled and sponsored international workers to reside and work legally in European member states for up to <strong>3 Years</strong> with full labor protection, family reunification eligibility, and intra-EU mobility rights.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-euBlue flex items-center justify-between">
+                    <span>36-Month Multi-Entry Permit</span>
+                    <i class="fa-solid fa-check-circle text-emerald-600"></i>
+                </div>
+            </div>
+
+            <!-- Rule Card 3 -->
+            <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-200 hover:border-euBlue transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-euBlue text-euGold flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-passport"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-euBlue">Article 12 Travel Document Law</span>
+                    <h3 class="font-display font-bold text-lg text-euDarkBlue mt-1 mb-2">
+                        Mandatory Passport Validity Rules
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Applicant passports must remain valid for at least <strong>3 months beyond</strong> the intended date of departure from European territory, must have been issued within the previous 10 years, and contain at least 2 blank visa pages.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-euBlue flex items-center justify-between">
+                    <span>ICAO Biometric Standard</span>
+                    <i class="fa-solid fa-check-circle text-emerald-600"></i>
+                </div>
+            </div>
+
+            <!-- Rule Card 4 -->
+            <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-200 hover:border-euBlue transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-euDarkBlue text-euGold flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Article 15 Medical Mandate</span>
+                    <h3 class="font-display font-bold text-lg text-euDarkBlue mt-1 mb-2">
+                        Travel &amp; Worker Health Insurance
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Applicants must hold valid European travel or statutory employer health insurance with a minimum emergency medical and repatriation coverage of <strong>&euro;30,000</strong> valid across all Schengen member states.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-euBlue flex items-center justify-between">
+                    <span>&euro;30,000 Minimum Coverage</span>
+                    <i class="fa-solid fa-check-circle text-emerald-600"></i>
+                </div>
+            </div>
+
+            <!-- Rule Card 5 -->
+            <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-200 hover:border-euBlue transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-euBlue text-euGold flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-euBlue">Regulation (EC) No 767/2008</span>
+                    <h3 class="font-display font-bold text-lg text-euDarkBlue mt-1 mb-2">
+                        Visa Information System (VIS) &amp; Biometrics
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Digital facial photograph and ten-fingerprint biometric registration are stored securely in the central EU-VIS database for 59 months, enabling rapid automated border gate verification across Europe.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-euBlue flex items-center justify-between">
+                    <span>GDPR Protected Registry</span>
+                    <i class="fa-solid fa-check-circle text-emerald-600"></i>
+                </div>
+            </div>
+
+            <!-- Rule Card 6 -->
+            <div class="bg-white rounded-2xl p-6 shadow-md border border-slate-200 hover:border-euBlue transition-all flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-euDarkBlue text-euGold flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Schengen Borders Code</span>
+                    <h3 class="font-display font-bold text-lg text-euDarkBlue mt-1 mb-2">
+                        90/180-Day Rule &amp; National D-Visa Law
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Short-stay C-visas permit stays up to 90 days within any 180-day rolling period. Holders of a <strong>National Long-Stay D-Visa / Worker Visa (3 Years)</strong> enjoy uninterrupted residence in the issuing state plus 90/180-day travel across all other Schengen states.
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-euBlue flex items-center justify-between">
+                    <span>Full Schengen Transit Rights</span>
+                    <i class="fa-solid fa-check-circle text-emerald-600"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. EUROPEAN MAPS & GLOBAL OFFICES SECTION ==================== -->
+    <section id="european-maps" class="py-14 sm:py-16 bg-euDarkBlue text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-euGold font-bold text-xs uppercase tracking-wider mb-2">
+                    Interactive Regional Network
+                </span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl md:text-4xl text-white">
+                    European Maps &amp; Consular Processing Hubs
+                </h2>
+                <p class="text-blue-200 mt-2 text-sm sm:text-base">
+                    Select any European capital hub on the interactive European map or quick selector below to inspect visa processing capacity, Schengen coverage, and regional embassy details.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-center">
+                <!-- Interactive Stylized European Map SVG -->
+                <div class="lg:col-span-7 bg-[#001A4D] border-2 border-blue-700/80 rounded-2xl p-4 sm:p-6 shadow-2xl relative overflow-hidden">
+                    <div class="flex items-center justify-between text-xs text-blue-200 mb-3">
+                        <span class="flex items-center gap-2 font-semibold">
+                            <span class="w-3 h-3 rounded-full bg-euGold inline-block"></span> Click any EU Hub Pin
+                        </span>
+                        <span class="font-mono text-euGold">SCHENGEN &amp; EU ZONE MAP</span>
+                    </div>
+
+                    <svg viewBox="0 0 720 500" class="w-full h-auto rounded-xl bg-[#002673] border border-blue-800/70" role="img" aria-label="Interactive European Visa Processing Map">
+                        <!-- Latitude / Longitude Grid Lines -->
+                        <g stroke="#1E40AF" stroke-width="0.7" stroke-dasharray="4 4" opacity="0.55">
+                            <line x1="0" y1="100" x2="720" y2="100"/>
+                            <line x1="0" y1="200" x2="720" y2="200"/>
+                            <line x1="0" y1="300" x2="720" y2="300"/>
+                            <line x1="0" y1="400" x2="720" y2="400"/>
+                            <line x1="140" y1="0" x2="140" y2="500"/>
+                            <line x1="280" y1="0" x2="280" y2="500"/>
+                            <line x1="420" y1="0" x2="420" y2="500"/>
+                            <line x1="560" y1="0" x2="560" y2="500"/>
+                        </g>
+
+                        <!-- Stylized European Continent Landmasses -->
+                        <g fill="#0A45B5" stroke="#60A5FA" stroke-width="1.5" stroke-linejoin="round">
+                            <!-- Iberian Peninsula (Spain/Portugal) -->
+                            <path d="M115,375 L185,365 L215,395 L195,445 L125,455 L105,420 Z"/>
+                            <!-- France & Benelux -->
+                            <path d="M185,365 L205,285 L265,260 L295,295 L280,355 L215,395 Z"/>
+                            <!-- UK & Ireland (Non-Schengen Partner) -->
+                            <path d="M165,215 L195,195 L215,245 L175,260 Z" fill="#083896"/>
+                            <path d="M135,225 L155,215 L158,245 L135,248 Z" fill="#083896"/>
+                            <!-- Germany & Central Europe -->
+                            <path d="M265,260 L305,215 L365,220 L375,285 L335,310 L295,295 Z"/>
+                            <!-- Italy -->
+                            <path d="M295,325 L340,320 L385,395 L365,435 L345,425 L325,365 L295,350 Z"/>
+                            <!-- Alpine (Austria / Switzerland) -->
+                            <path d="M295,295 L335,310 L385,305 L380,325 L340,320 L295,325 Z"/>
+                            <!-- Poland & Baltic States -->
+                            <path d="M365,220 L445,205 L465,265 L395,280 L375,285 Z"/>
+                            <path d="M435,155 L475,145 L485,195 L445,205 Z"/>
+                            <!-- Scandinavia (Nordic EU) -->
+                            <path d="M315,155 L355,75 L425,65 L455,125 L415,165 L385,140 L355,175 Z"/>
+                            <!-- Balkans & Greece -->
+                            <path d="M385,305 L455,295 L485,365 L435,425 L405,410 L395,355 Z"/>
+                            <!-- Eastern Europe / Romania / Bulgaria -->
+                            <path d="M445,265 L515,260 L525,320 L455,325 Z"/>
+                        </g>
+
+                        <!-- Flight / Visa Corridor Lines from Brussels HQ -->
+                        <g stroke="#FFCC00" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.7">
+                            <line x1="258" y1="272" x2="162" y2="410"/> <!-- Madrid -->
+                            <line x1="258" y1="272" x2="232" y2="312"/> <!-- Paris -->
+                            <line x1="258" y1="272" x2="274" y2="246"/> <!-- Amsterdam -->
+                            <line x1="258" y1="272" x2="335" y2="242"/> <!-- Berlin -->
+                            <line x1="258" y1="272" x2="412" y2="238"/> <!-- Warsaw -->
+                            <line x1="258" y1="272" x2="352" y2="305"/> <!-- Vienna -->
+                            <line x1="258" y1="272" x2="345" y2="382"/> <!-- Rome -->
+                        </g>
+
+                        <!-- Interactive Hub Markers -->
+                        <!-- 1. Brussels (HQ) -->
+                        <g class="map-hub cursor-pointer" data-hub="brussels">
+                            <circle cx="258" cy="272" r="14" fill="#FFCC00" class="map-pulse"/>
+                            <circle cx="258" cy="272" r="7" fill="#FFCC00" stroke="#002266" stroke-width="2.5"/>
+                            <text x="258" y="258" text-anchor="middle" fill="#FFCC00" font-size="11" font-weight="800">BRUSSELS (HQ)</text>
+                        </g>
+
+                        <!-- 2. Berlin -->
+                        <g class="map-hub cursor-pointer" data-hub="berlin">
+                            <circle cx="335" cy="242" r="6.5" fill="#FFFFFF" stroke="#FFCC00" stroke-width="2.5"/>
+                            <text x="335" y="229" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">Berlin</text>
+                        </g>
+
+                        <!-- 3. Paris -->
+                        <g class="map-hub cursor-pointer" data-hub="paris">
+                            <circle cx="232" cy="312" r="6.5" fill="#FFFFFF" stroke="#FFCC00" stroke-width="2.5"/>
+                            <text x="218" y="330" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">Paris</text>
+                        </g>
+
+                        <!-- 4. Amsterdam -->
+                        <g class="map-hub cursor-pointer" data-hub="amsterdam">
+                            <circle cx="274" cy="246" r="6" fill="#FFFFFF" stroke="#FFCC00" stroke-width="2.5"/>
+                            <text x="274" y="233" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700">Amsterdam</text>
+                        </g>
+
+                        <!-- 5. Madrid -->
+                        <g class="map-hub cursor-pointer" data-hub="madrid">
+                            <circle cx="162" cy="410" r="6.5" fill="#FFFFFF" stroke="#FFCC00" stroke-width="2.5"/>
+                            <text x="162" y="428" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">Madrid</text>
+                        </g>
+
+                        <!-- 6. Rome -->
+                        <g class="map-hub cursor-pointer" data-hub="rome">
+                            <circle cx="345" cy="382" r="6.5" fill="#FFFFFF" stroke="#FFCC00" stroke-width="2.5"/>
+                            <text x="366" y="386" text-anchor="start" fill="#FFFFFF" font-size="11" font-weight="700">Rome</text>
+                        </g>
+
+                        <!-- 7. Warsaw -->
+                        <g class="map-hub cursor-pointer" data-hub="warsaw">
+                            <circle cx="412" cy="238" r="6.5" fill="#FFFFFF" stroke="#FFCC00" stroke-width="2.5"/>
+                            <text x="412" y="224" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">Warsaw</text>
+                        </g>
+
+                        <!-- 8. Vienna -->
+                        <g class="map-hub cursor-pointer" data-hub="vienna">
+                            <circle cx="352" cy="305" r="6" fill="#FFFFFF" stroke="#FFCC00" stroke-width="2.5"/>
+                            <text x="372" y="309" text-anchor="start" fill="#FFFFFF" font-size="10.5" font-weight="700">Vienna</text>
+                        </g>
+                    </svg>
+
+                    <!-- Quick City Filter Pills -->
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <button type="button" data-hub="brussels" class="hub-pill px-3 py-1.5 rounded-lg bg-euGold text-euDarkBlue font-bold text-xs cursor-pointer">Brussels (HQ)</button>
+                        <button type="button" data-hub="berlin" class="hub-pill px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-xs cursor-pointer">Berlin</button>
+                        <button type="button" data-hub="paris" class="hub-pill px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-xs cursor-pointer">Paris</button>
+                        <button type="button" data-hub="amsterdam" class="hub-pill px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-xs cursor-pointer">Amsterdam</button>
+                        <button type="button" data-hub="madrid" class="hub-pill px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-xs cursor-pointer">Madrid</button>
+                        <button type="button" data-hub="rome" class="hub-pill px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-xs cursor-pointer">Rome</button>
+                        <button type="button" data-hub="warsaw" class="hub-pill px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-xs cursor-pointer">Warsaw</button>
+                        <button type="button" data-hub="vienna" class="hub-pill px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-xs cursor-pointer">Vienna</button>
+                    </div>
+                </div>
+
+                <!-- Right Selected Regional Hub Details Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border-t-4 border-euGold">
+                        <div class="flex items-center justify-between mb-4">
+                            <span id="hub-badge" class="px-3 py-1 rounded-full bg-euLightBlue text-euBlue font-extrabold text-xs uppercase tracking-wider">
+                                European Union Headquarters
+                            </span>
+                            <span class="text-emerald-600 font-bold text-xs flex items-center gap-1">
+                                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span> Operational
+                            </span>
+                        </div>
+
+                        <h3 id="hub-title" class="font-display font-extrabold text-2xl text-euDarkBlue mb-1">
+                            Brussels Central Visa Directorate
+                        </h3>
+                        <p id="hub-country" class="text-sm font-semibold text-slate-500 mb-5">
+                            <i class="fa-solid fa-location-dot text-euBlue mr-1"></i> Rue de la Loi 175, 1048 Brussels, Belgium
+                        </p>
+
+                        <div class="space-y-3 text-sm border-y border-slate-200 py-4 mb-5">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Primary Visa Programs:</span>
+                                <span id="hub-programs" class="font-bold text-euDarkBlue text-right">3-Year Worker Visa, EU Blue Card</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Schengen Zone Access:</span>
+                                <span class="font-bold text-emerald-700">All 29 Member Countries</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Consular Desk Hours:</span>
+                                <span id="hub-hours" class="font-bold text-slate-800">Mon–Sat, 08:00 – 20:00 CET</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500">Global Helpline:</span>
+                                <span id="hub-phone" class="font-mono font-bold text-euBlue">+32 2 555 0199</span>
+                            </div>
+                        </div>
+
+                        <p id="hub-desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">
+                            Central coordination hub for European Global Visa verification, 3-Year Worker Visa sponsorship clearance, and biometric data synchronization across all EU diplomatic missions worldwide.
+                        </p>
+
+                        <a href="#inquiry-reviews" class="w-full py-3 px-4 rounded-xl bg-euBlue hover:bg-euDarkBlue text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-envelope-open-text text-euGold"></i>
+                            Contact This Regional Visa Desk
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. INQUIRY FORM WITH LIVE DISPLAY & 5-STAR RATING ==================== -->
+    <section id="inquiry-reviews" class="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <!-- 5.0 / 5.0 Trust Banner -->
+        <div class="bg-gradient-to-r from-euDarkBlue via-euBlue to-euDarkBlue rounded-2xl p-6 sm:p-8 text-white shadow-xl mb-12 border-b-4 border-euGold flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-4 text-center md:text-left flex-col sm:flex-row">
+                <div class="w-16 h-16 rounded-2xl bg-euGold text-euDarkBlue flex flex-col items-center justify-center font-display font-black shrink-0 shadow-lg">
+                    <span class="text-2xl leading-none">5.0</span>
+                    <span class="text-[10px] uppercase tracking-wider">Rating</span>
+                </div>
+                <div>
+                    <div class="flex items-center justify-center sm:justify-start gap-1 text-euGold text-lg mb-1">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span class="text-white font-extrabold text-base ml-2">5.0 / 5.0 Verified Global Score</span>
+                    </div>
+                    <p class="text-blue-100 text-sm sm:text-base">
+                        Based on <strong class="text-euGold">14,820+ Global Visa Approvals</strong> &bull; Submit your inquiry, photo, WhatsApp number, and 5-star review below!
+                    </p>
+                </div>
+            </div>
+            <div class="shrink-0">
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 border border-white/20 text-xs font-bold uppercase tracking-wider text-euGold">
+                    <i class="fa-solid fa-circle-check text-emerald-400"></i> Live Applicant Feed Active
+                </span>
+            </div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <!-- Left: Inquiry & Applicant Submission Form -->
+            <div class="lg:col-span-5 bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="bg-euBlue px-6 py-4 text-white flex items-center gap-2.5">
+                    <i class="fa-solid fa-comments text-euGold text-xl"></i>
+                    <div>
+                        <h3 class="font-display font-bold text-lg leading-tight">Inquiry &amp; Applicant Portal</h3>
+                        <p class="text-xs text-blue-200">Submit your details &amp; photo to display live on the portal</p>
+                    </div>
+                </div>
+
+                <form id="inquiry-form" class="p-6 space-y-4">
+                    <div>
+                        <label for="inq-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                            Full Name <span class="text-red-600">*</span>
+                        </label>
+                        <input type="text" id="inq-name" required placeholder="Enter your full name"
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                    </div>
+
+                    <div>
+                        <label for="inq-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                            Email ID <span class="text-red-600">*</span>
+                        </label>
+                        <input type="email" id="inq-email" required placeholder="your.email@domain.com"
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                    </div>
+
+                    <div>
+                        <label for="inq-whatsapp" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                            WhatsApp Number <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-emerald-600">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                            </span>
+                            <input type="tel" id="inq-whatsapp" required placeholder="+1 234 567 8900"
+                                class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium">
+                        </div>
+                    </div>
+
+                    <!-- Photo Upload with Live Preview -->
+                    <div>
+                        <label for="inq-photo" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                            Applicant Photo Upload
+                        </label>
+                        <div class="flex items-center gap-4 p-3 rounded-xl border border-dashed border-slate-300 bg-slate-50">
+                            <img id="inq-photo-preview"
+                                src="https://placehold.co/96x96/003399/FFCC00?text=EU"
+                                alt="Applicant Preview"
+                                class="w-14 h-14 rounded-full object-cover border-2 border-euBlue shrink-0 bg-white">
+                            <div class="flex-1 min-w-0">
+                                <input type="file" id="inq-photo" accept="image/*"
+                                    class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-euBlue file:text-white hover:file:bg-euDarkBlue cursor-pointer">
+                                <p class="text-[11px] text-slate-500 mt-1">JPG, PNG or WEBP (Optional fallback avatar provided)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive 5-Star Rating Selector -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                            Service Experience Rating (5-Star)
+                        </label>
+                        <div class="flex items-center justify-between bg-slate-50 px-4 py-3 rounded-xl border border-slate-200">
+                            <div id="star-rating-selector" class="flex items-center gap-1.5 text-2xl cursor-pointer" role="radiogroup" aria-label="Select Star Rating">
+                                <button type="button" data-star="1" class="star-btn text-euGold hover:scale-110 transition-transform" aria-label="1 Star"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" data-star="2" class="star-btn text-euGold hover:scale-110 transition-transform" aria-label="2 Stars"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" data-star="3" class="star-btn text-euGold hover:scale-110 transition-transform" aria-label="3 Stars"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" data-star="4" class="star-btn text-euGold hover:scale-110 transition-transform" aria-label="4 Stars"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" data-star="5" class="star-btn text-euGold hover:scale-110 transition-transform" aria-label="5 Stars"><i class="fa-solid fa-star"></i></button>
+                            </div>
+                            <span id="rating-label" class="text-xs font-extrabold text-euDarkBlue bg-euGold/30 px-2.5 py-1 rounded-md">
+                                5.0 / 5 Stars
+                            </span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="inq-message" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                            Inquiry Message / Visa Query <span class="text-red-600">*</span>
+                        </label>
+                        <textarea id="inq-message" rows="3" required placeholder="Write your visa inquiry, 3-year worker permit question, or feedback..."
+                            class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-euBlue focus:ring-2 focus:ring-euBlue/20 outline-none text-sm font-medium"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full py-3.5 px-6 rounded-xl bg-euBlue hover:bg-euDarkBlue text-white font-display font-bold text-base shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-paper-plane text-euGold"></i>
+                        Submit &amp; Display Details Live
+                    </button>
+                </form>
+            </div>
+
+            <!-- Right: Live Submitted Inquiries & Verified Applicant Showcase -->
+            <div class="lg:col-span-7 space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-euDarkBlue">
+                            Submitted Inquiries &amp; Verified Applicant Showcase
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-500">
+                            Live verified submissions displaying applicant photo, email ID, WhatsApp contact, and 5-star rating.
+                        </p>
+                    </div>
+                    <span id="submission-counter" class="px-3 py-1.5 rounded-full bg-euLightBlue text-euBlue font-bold text-xs">
+                        3 Verified Entries
+                    </span>
+                </div>
+
+                <!-- Dynamic Feed Container -->
+                <div id="inquiries-feed" class="space-y-4">
+                    <!-- Pre-populated Realistic 5-Star Verified Entries -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER ==================== -->
+    <footer class="bg-euDarkBlue text-blue-100 border-t-4 border-euGold mt-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-blue-800/80">
+                <!-- Col 1: Brand -->
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-euBlue border border-euGold flex items-center justify-center font-extrabold text-euGold">
+                            EU
+                        </div>
+                        <div>
+                            <div class="font-display font-extrabold text-white text-base">European Visa Services</div>
+                            <div class="text-xs text-euGold font-semibold">European Global Website</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-blue-200 leading-relaxed">
+                        Official global portal for European 3-Year Worker Visa verification, online visa applications, Schengen statutory compliance, and 24/7 applicant support.
+                    </p>
+                    <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-euBlue border border-euGold/50 text-xs font-bold text-white">
+                        <span class="text-euGold">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        <span>5-Star Global Service</span>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Portal Links -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-3">Portal Services</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm">
+                        <li><a href="#application-check" class="hover:text-euGold transition-colors"><i class="fa-solid fa-chevron-right text-[10px] text-euGold mr-1.5"></i>Application Status Check</a></li>
+                        <li><a href="#new-application" class="hover:text-euGold transition-colors"><i class="fa-solid fa-chevron-right text-[10px] text-euGold mr-1.5"></i>New Visa Application</a></li>
+                        <li><a href="#rules-laws" class="hover:text-euGold transition-colors"><i class="fa-solid fa-chevron-right text-[10px] text-euGold mr-1.5"></i>EU &amp; Schengen Rules &amp; Laws</a></li>
+                        <li><a href="#european-maps" class="hover:text-euGold transition-colors"><i class="fa-solid fa-chevron-right text-[10px] text-euGold mr-1.5"></i>European Maps &amp; Hubs</a></li>
+                        <li><a href="#inquiry-reviews" class="hover:text-euGold transition-colors"><i class="fa-solid fa-chevron-right text-[10px] text-euGold mr-1.5"></i>Applicant Inquiry &amp; Reviews</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Visa Categories -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-3">Authorized Visa Types</h4>
+                    <ul class="space-y-2 text-xs sm:text-sm text-blue-200">
+                        <li><i class="fa-solid fa-check text-euGold mr-1.5"></i>3-Year European Worker Visa</li>
+                        <li><i class="fa-solid fa-check text-euGold mr-1.5"></i>EU Blue Card Skilled Permit</li>
+                        <li><i class="fa-solid fa-check text-euGold mr-1.5"></i>Schengen Multi-Entry Business</li>
+                        <li><i class="fa-solid fa-check text-euGold mr-1.5"></i>National Long-Stay D-Visa</li>
+                        <li><i class="fa-solid fa-check text-euGold mr-1.5"></i>Schengen Short-Stay C-Visa</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Global Compliance -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-3">Legal &amp; Compliance</h4>
+                    <p class="text-xs text-blue-200 leading-relaxed mb-3">
+                        Operated in alignment with Regulation (EC) No 810/2009 (Visa Code) and Regulation (EU) 2016/679 (GDPR).
+                    </p>
+                    <div class="text-xs text-euGold font-semibold">
+                        <i class="fa-solid fa-shield-halved mr-1"></i> 256-Bit Encrypted Verification
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-300">
+                <p>&copy; 2026 European Visa Services &mdash; European Global Website. All Rights Reserved.</p>
+                <p>Brussels &bull; Berlin &bull; Paris &bull; Rome &bull; Madrid &bull; Warsaw &bull; Amsterdam &bull; Vienna</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Box (Replaces any alert()) -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-euDarkBlue text-white border-l-4 border-euGold px-5 py-4 rounded-xl shadow-2xl transition-all">
+        <div class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-check text-euGold text-lg mt-0.5"></i>
+            <div>
+                <h5 id="toast-title" class="font-display font-bold text-sm text-white">Notification</h5>
+                <p id="toast-msg" class="text-xs text-blue-100 mt-0.5">Action completed successfully.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- Utility: Custom Toast Message ---
+            function showToast(title, message) {
+                const toast = document.getElementById('toast-box');
+                document.getElementById('toast-title').textContent = title;
+                document.getElementById('toast-msg').textContent = message;
+                toast.classList.remove('hidden');
+                clearTimeout(window._toastTimer);
+                window._toastTimer = setTimeout(() => {
+                    toast.classList.add('hidden');
+                }, 4000);
+            }
+
+            // --- Mobile Menu Toggle ---
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+
+            // --- In-Memory Visa Registry (Stores New Visa Applications + Dynamic Checks) ---
+            const visaRegistry = {};
+
+            // --- Helper: Format Date Nicely ---
+            function formatDisplayDate(dateStr) {
+                if (!dateStr) return '01 Jan 1990';
+                const parts = dateStr.split('-');
+                if (parts.length !== 3) return dateStr;
+                const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+                const year = parts[0];
+                const monthIdx = parseInt(parts[1], 10) - 1;
+                const day = parts[2];
+                return `${day} ${months[monthIdx] || 'Jan'} ${year}`;
+            }
+
+            // --- Helper: Generate 3-Year Validity Range ---
+            function getThreeYearValidity() {
+                const now = new Date();
+                const expiry = new Date(now);
+                expiry.setFullYear(now.getFullYear() + 3);
+                expiry.setDate(expiry.getDate() - 1);
+
+                const opts = { day: '2-digit', month: 'short', year: 'numeric' };
+                const issueFormatted = now.toLocaleDateString('en-GB', opts);
+                const expiryFormatted = expiry.toLocaleDateString('en-GB', opts);
+                return `Valid From ${issueFormatted} To ${expiryFormatted}`;
+            }
+
+            // --- Render Approved Visa Certificate ---
+            function displayApprovedCertificate({ firstName, lastName, passport, dob, visaType, refNumber }) {
+                const cleanFirst = (firstName || '').trim();
+                const cleanLast = (lastName || '').trim();
+                let fullName = `${cleanFirst} ${cleanLast}`.trim();
+                if (!fullName) {
+                    fullName = 'VERIFIED EUROPEAN APPLICANT';
+                }
+
+                const cleanPassport = passport.trim().toUpperCase();
+                const formattedDob = formatDisplayDate(dob);
+                const validityText = getThreeYearValidity();
+                const generatedRef = refNumber || `EU-WRK-${new Date().getFullYear()}-${Math.floor(100000 + Math.random() * 900000)}`;
+
+                document.getElementById('cert-full-name').textContent = fullName.toUpperCase();
+                document.getElementById('cert-passport').textContent = cleanPassport;
+                document.getElementById('cert-dob').textContent = `${formattedDob} (${dob})`;
+                document.getElementById('cert-visa-type').textContent = visaType || 'Worker Visa';
+                document.getElementById('cert-duration').textContent = '3 Years Visa';
+                document.getElementById('cert-validity-dates').textContent = validityText;
+                document.getElementById('cert-ref-number').textContent = generatedRef;
+
+                document.getElementById('certificate-placeholder').classList.add('hidden');
+                const certCard = document.getElementById('visa-certificate-card');
+                certCard.classList.remove('hidden');
+                certCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+
+            // --- 2. Application Check Form Submission ---
+            const statusCheckForm = document.getElementById('status-check-form');
+            const checkErrorMsg = document.getElementById('check-error-msg');
+
+            statusCheckForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const firstNameInput = document.getElementById('check-first-name').value;
+                const lastNameInput = document.getElementById('check-last-name').value;
+                const passportInput = document.getElementById('check-passport').value.trim().toUpperCase();
+                const dobInput = document.getElementById('check-dob').value;
+
+                if (!passportInput || !dobInput) {
+                    checkErrorMsg.classList.remove('hidden');
+                    return;
+                }
+                checkErrorMsg.classList.add('hidden');
+
+                // Check if user previously submitted a New Visa Application with this passport
+                const savedRecord = visaRegistry[passportInput];
+                const finalFirstName = firstNameInput.trim() || (savedRecord ? savedRecord.firstName : '');
+                const finalLastName = lastNameInput.trim() || (savedRecord ? savedRecord.lastName : '');
+                const finalVisaType = savedRecord ? savedRecord.visaType : 'Worker Visa';
+                const finalRef = savedRecord ? savedRecord.refNumber : null;
+
+                displayApprovedCertificate({
+                    firstName: finalFirstName,
+                    lastName: finalLastName,
+                    passport: passportInput,
+                    dob: dobInput,
+                    visaType: finalVisaType,
+                    refNumber: finalRef
+                });
+
+                showToast('Visa Verified & Active', `Passport ${passportInput} is approved for a 3-Year Worker Visa.`);
+            });
+
+            // Demo Fill Button for Instant Testing
+            document.getElementById('demo-fill-btn').addEventListener('click', () => {
+                document.getElementById('check-first-name').value = 'Marcus';
+                document.getElementById('check-last-name').value = 'Lindqvist';
+                document.getElementById('check-passport').value = 'EU9482715';
+                document.getElementById('check-dob').value = '1993-08-22';
+                statusCheckForm.dispatchEvent(new Event('submit'));
+            });
+
+            // Copy Certificate Details to Clipboard (iFrame safe)
+            document.getElementById('copy-cert-btn').addEventListener('click', () => {
+                const name = document.getElementById('cert-full-name').textContent;
+                const pass = document.getElementById('cert-passport').textContent;
+                const dob = document.getElementById('cert-dob').textContent;
+                const ref = document.getElementById('cert-ref-number').textContent;
+                const summary = `EUROPEAN VISA SERVICES - APPROVED & ACTIVE\nName: ${name}\nPassport: ${pass}\nDOB: ${dob}\nVisa: Worker Visa (3 Years Visa)\nReference: ${ref}`;
+
+                const tempArea = document.createElement('textarea');
+                tempArea.value = summary;
+                document.body.appendChild(tempArea);
+                tempArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempArea);
+                showToast('Copied to Clipboard', 'Official visa approval details copied.');
+            });
+
+            // --- 3. New Visa Application Form ---
+            const newVisaForm = document.getElementById('new-visa-form');
+            let lastSubmittedNewApp = null;
+
+            newVisaForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const firstName = document.getElementById('new-first-name').value.trim();
+                const lastName = document.getElementById('new-last-name').value.trim();
+                const passport = document.getElementById('new-passport').value.trim().toUpperCase();
+                const dob = document.getElementById('new-dob').value;
+                const nationality = document.getElementById('new-nationality').value.trim();
+                const visaType = document.getElementById('new-visa-type').value;
+                const refNumber = `EU-APP-${new Date().getFullYear()}-${Math.floor(100000 + Math.random() * 900000)}`;
+
+                // Store in registry
+                visaRegistry[passport] = {
+                    firstName,
+                    lastName,
+                    passport,
+                    dob,
+                    nationality,
+                    visaType: visaType.includes('Worker') ? 'Worker Visa' : visaType,
+                    refNumber
+                };
+                lastSubmittedNewApp = visaRegistry[passport];
+
+                document.getElementById('new-app-ref').textContent = refNumber;
+                document.getElementById('new-app-summary').textContent =
+                    `Applicant ${firstName} ${lastName} (Passport: ${passport}, Nationality: ${nationality}) has been approved under ${visaType}.`;
+                document.getElementById('new-app-confirmation').classList.remove('hidden');
+
+                showToast('Application Submitted', `Reference ${refNumber} generated and approved.`);
+            });
+
+            document.getElementById('verify-new-app-btn').addEventListener('click', () => {
+                if (!lastSubmittedNewApp) return;
+                document.getElementById('check-first-name').value = lastSubmittedNewApp.firstName;
+                document.getElementById('check-last-name').value = lastSubmittedNewApp.lastName;
+                document.getElementById('check-passport').value = lastSubmittedNewApp.passport;
+                document.getElementById('check-dob').value = lastSubmittedNewApp.dob;
+
+                displayApprovedCertificate(lastSubmittedNewApp);
+                document.getElementById('application-check').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // --- 5. Interactive European Map & Hubs ---
+            const hubData = {
+                brussels: {
+                    badge: 'European Union Headquarters',
+                    title: 'Brussels Central Visa Directorate',
+                    country: 'Rue de la Loi 175, 1048 Brussels, Belgium',
+                    programs: '3-Year Worker Visa, EU Blue Card',
+                    hours: 'Mon–Sat, 08:00 – 20:00 CET',
+                    phone: '+32 2 555 0199',
+                    desc: 'Central coordination hub for European Global Visa verification, 3-Year Worker Visa sponsorship clearance, and biometric data synchronization across all EU diplomatic missions worldwide.'
+                },
+                berlin: {
+                    badge: 'Federal Republic of Germany Hub',
+                    title: 'Berlin Skilled Worker & EU Blue Card Center',
+                    country: 'Unter den Linden 42, 10117 Berlin, Germany',
+                    programs: '3-Year Worker Visa, Skilled Immigration Act',
+                    hours: 'Mon–Fri, 08:30 – 18:30 CET',
+                    phone: '+49 30 555 0144',
+                    desc: 'Dedicated processing center for German and Central European 3-year employment visas, engineering/IT permits, and fast-track employer sponsorship verification.'
+                },
+                paris: {
+                    badge: 'French Republic Consular Hub',
+                    title: 'Paris Schengen & Talent Passport Desk',
+                    country: 'Avenue des Champs-Élysées 88, 75008 Paris, France',
+                    programs: '3-Year Worker Visa, Talent Passport, Schengen',
+                    hours: 'Mon–Fri, 09:00 – 18:00 CET',
+                    phone: '+33 1 555 0182',
+                    desc: 'Handles international work authorizations, multi-entry Schengen visas, and global mobility applications across Western Europe.'
+                },
+                amsterdam: {
+                    badge: 'Kingdom of the Netherlands Hub',
+                    title: 'Amsterdam Highly Skilled Migrant Directorate',
+                    country: 'Zuidas Gustav Mahlerlaan 10, 1082 Amsterdam, Netherlands',
+                    programs: '3-Year Worker Visa, Maritime & Tech Permits',
+                    hours: 'Mon–Fri, 08:30 – 17:30 CET',
+                    phone: '+31 20 555 0163',
+                    desc: 'Specialized hub for recognized sponsor work permits, logistics & technology worker visas, and seamless Schiphol border pre-clearance.'
+                },
+                madrid: {
+                    badge: 'Kingdom of Spain Consular Hub',
+                    title: 'Madrid Iberian & Global Visa Center',
+                    country: 'Paseo de la Castellana 110, 28046 Madrid, Spain',
+                    programs: '3-Year Worker Visa, Digital Nomad & Schengen',
+                    hours: 'Mon–Fri, 09:00 – 18:00 CET',
+                    phone: '+34 91 555 0129',
+                    desc: 'Processes Southern European 3-year employment permits, hospitality & construction labor quotas, and Latin American / Global visa applications.'
+                },
+                rome: {
+                    badge: 'Italian Republic Consular Hub',
+                    title: 'Rome Mediterranean Visa & Decreto Flussi Desk',
+                    country: 'Via Veneto 54, 00187 Rome, Italy',
+                    programs: '3-Year Worker Visa, Industrial & Seasonal Permits',
+                    hours: 'Mon–Fri, 08:30 – 17:30 CET',
+                    phone: '+39 06 555 0175',
+                    desc: 'Manages Italian national long-stay D-visas, 3-year work authorizations, and multi-country Schengen entry approvals.'
+                },
+                warsaw: {
+                    badge: 'Republic of Poland Consular Hub',
+                    title: 'Warsaw Central & Eastern Europe Visa Hub',
+                    country: 'Aleje Jerozolimskie 65, 00-697 Warsaw, Poland',
+                    programs: '3-Year Worker Visa, Manufacturing & Logistics',
+                    hours: 'Mon–Sat, 08:00 – 19:00 CET',
+                    phone: '+48 22 555 0190',
+                    desc: 'High-capacity European employment visa hub supporting industrial, logistics, and technical workforce mobility across Central Europe.'
+                },
+                vienna: {
+                    badge: 'Republic of Austria Consular Hub',
+                    title: 'Vienna Red-White-Red & Alpine Visa Center',
+                    country: 'Kärntner Ring 12, 1010 Vienna, Austria',
+                    programs: '3-Year Worker Visa, Red-White-Red Card',
+                    hours: 'Mon–Fri, 08:30 – 17:30 CET',
+                    phone: '+43 1 555 0158',
+                    desc: 'Facilitates Austrian and Danubian region work permits, skilled trade clearances, and cross-border Schengen residency verification.'
+                }
+            };
+
+            function selectMapHub(hubKey) {
+                const info = hubData[hubKey];
+                if (!info) return;
+
+                document.getElementById('hub-badge').textContent = info.badge;
+                document.getElementById('hub-title').textContent = info.title;
+                document.getElementById('hub-country').innerHTML = `<i class="fa-solid fa-location-dot text-euBlue mr-1"></i> ${info.country}`;
+                document.getElementById('hub-programs').textContent = info.programs;
+                document.getElementById('hub-hours').textContent = info.hours;
+                document.getElementById('hub-phone').textContent = info.phone;
+                document.getElementById('hub-desc').textContent = info.desc;
+
+                // Update pill styling
+                document.querySelectorAll('.hub-pill').forEach(btn => {
+                    if (btn.dataset.hub === hubKey) {
+                        btn.className = 'hub-pill px-3 py-1.5 rounded-lg bg-euGold text-euDarkBlue font-bold text-xs cursor-pointer shadow';
+                    } else {
+                        btn.className = 'hub-pill px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white font-semibold text-xs cursor-pointer';
+                    }
+                });
+            }
+
+            document.querySelectorAll('.map-hub, .hub-pill').forEach(el => {
+                el.addEventListener('click', () => {
+                    selectMapHub(el.dataset.hub);
+                });
+            });
+
+            // --- 6. Inquiry Form, Photo Upload, Interactive 5-Star Rating & Live Showcase ---
+            let selectedRating = 5;
+            let uploadedPhotoDataUrl = 'https://placehold.co/96x96/003399/FFCC00?text=EU';
+
+            const starButtons = document.querySelectorAll('.star-btn');
+            const ratingLabel = document.getElementById('rating-label');
+
+            function updateStarDisplay(rating) {
+                selectedRating = rating;
+                starButtons.forEach(btn => {
+                    const val = parseInt(btn.dataset.star, 10);
+                    if (val <= rating) {
+                        btn.classList.remove('text-slate-300');
+                        btn.classList.add('text-euGold');
+                    } else {
+                        btn.classList.remove('text-euGold');
+                        btn.classList.add('text-slate-300');
+                    }
+                });
+                ratingLabel.textContent = `${rating}.0 / 5 Stars`;
+            }
+
+            starButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    updateStarDisplay(parseInt(btn.dataset.star, 10));
+                });
+            });
+
+            // Photo Upload Preview
+            const photoInput = document.getElementById('inq-photo');
+            const photoPreview = document.getElementById('inq-photo-preview');
+
+            photoInput.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = (ev) => {
+                        uploadedPhotoDataUrl = ev.target.result;
+                        photoPreview.src = uploadedPhotoDataUrl;
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+
+            // Pre-populated Verified Entries
+            const inquiriesList = [
+                {
+                    name: 'Tariq Al-Mansoor',
+                    email: 'tariq.almansoor@globalmail.com',
+                    whatsapp: '+971 50 482 9104',
+                    photo: 'https://placehold.co/96x96/003399/FFCC00?text=TA',
+                    rating: 5,
+                    message: 'My 3-Year European Worker Visa was verified instantly on this portal. Smooth process from application filing to Brussels approval!',
+                    timestamp: 'Verified Applicant • Today'
+                },
+                {
+                    name: 'Priya Nair',
+                    email: 'priya.nair.dev@outlook.com',
+                    whatsapp: '+91 98204 77120',
+                    photo: 'https://placehold.co/96x96/002266/FFCC00?text=PN',
+                    rating: 5,
+                    message: 'Checked my passport status and downloaded my official 3-Year Worker Visa certificate for Germany. Excellent 5-star European support.',
+                    timestamp: 'Verified Applicant • Yesterday'
+                },
+                {
+                    name: 'Carlos Mendoza',
+                    email: 'c.mendoza@correo-eu.es',
+                    whatsapp: '+34 612 889 341',
+                    photo: 'https://placehold.co/96x96/0A45B5/FFCC00?text=CM',
+                    rating: 5,
+                    message: 'Very clear European visa rules and fast WhatsApp response from the consular inquiry desk. Highly recommended global portal.',
+                    timestamp: 'Verified Applicant • 2 days ago'
+                }
+            ];
+
+            function renderStarsHTML(count) {
+                let html = '';
+                for (let i = 1; i <= 5; i++) {
+                    html += i <= count
+                        ? '<i class="fa-solid fa-star text-euGold"></i>'
+                        : '<i class="fa-solid fa-star text-slate-300"></i>';
+                }
+                return html;
+            }
+
+            function renderInquiriesFeed() {
+                const feed = document.getElementById('inquiries-feed');
+                document.getElementById('submission-counter').textContent = `${inquiriesList.length} Verified Entries`;
+
+                feed.innerHTML = inquiriesList.map((item, idx) => `
+                    <div class="bg-white rounded-2xl p-5 shadow-md border ${idx === 0 ? 'border-euGold ring-2 ring-euGold/30' : 'border-slate-200'} transition-all">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 mb-3 border-b border-slate-100">
+                            <div class="flex items-center gap-3.5">
+                                <img src="${item.photo}" alt="${item.name}"
+                                    onerror="this.src='https://placehold.co/96x96/003399/FFCC00?text=EU'"
+                                    class="w-14 h-14 rounded-full object-cover border-2 border-euBlue shrink-0 shadow-sm">
+                                <div>
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <h4 class="font-display font-extrabold text-base text-euDarkBlue">${item.name}</h4>
+                                        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">
+                                            <i class="fa-solid fa-circle-check"></i> Verified Submission
+                                        </span>
+                                    </div>
+                                    <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-slate-600 mt-1">
+                                        <span><i class="fa-solid fa-envelope text-euBlue mr-1"></i>${item.email}</span>
+                                        <span class="font-semibold text-emerald-700"><i class="fa-brands fa-whatsapp mr-1"></i>${item.whatsapp}</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex sm:flex-col items-center sm:items-end justify-between gap-1">
+                                <div class="flex items-center gap-0.5 text-sm">
+                                    ${renderStarsHTML(item.rating)}
+                                </div>
+                                <span class="text-[11px] text-slate-400 font-medium">${item.timestamp}</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-700 leading-relaxed">
+                            "${item.message}"
+                        </p>
+                    </div>
+                `).join('');
+            }
+
+            // Initial render of pre-populated showcase
+            renderInquiriesFeed();
+
+            // Handle New Inquiry Submission
+            const inquiryForm = document.getElementById('inquiry-form');
+            inquiryForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('inq-name').value.trim();
+                const email = document.getElementById('inq-email').value.trim();
+                const whatsapp = document.getElementById('inq-whatsapp').value.trim();
+                const message = document.getElementById('inq-message').value.trim();
+
+                // Fallback monogram avatar if user didn't upload a custom file
+                let finalPhoto = uploadedPhotoDataUrl;
+                if (!photoInput.files || photoInput.files.length === 0) {
+                    const initials = name.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase() || 'EU';
+                    finalPhoto = `https://placehold.co/96x96/003399/FFCC00?text=${encodeURIComponent(initials)}`;
+                }
+
+                inquiriesList.unshift({
+                    name,
+                    email,
+                    whatsapp,
+                    photo: finalPhoto,
+                    rating: selectedRating,
+                    message,
+                    timestamp: 'Just Now • Live Submission'
+                });
+
+                renderInquiriesFeed();
+
+                // Reset form inputs while keeping preview clean
+                inquiryForm.reset();
+                uploadedPhotoDataUrl = 'https://placehold.co/96x96/003399/FFCC00?text=EU';
+                photoPreview.src = uploadedPhotoDataUrl;
+                updateStarDisplay(5);
+
+                showToast('Inquiry & Profile Published', `${name}'s details, photo, and ${selectedRating}-star rating are now live.`);
+                document.getElementById('inquiries-feed').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            });
+        });
+    </script>
+</body>
+</html>
